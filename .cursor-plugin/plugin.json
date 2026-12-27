@@ -1,0 +1,12 @@
+{
+  "name": "oss-contributor",
+  "description": "Pre-flight vetted open-source contribution workflow via Git and gh CLI: collision checks, policy vetting, surgical diffs, and approval gates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Soham Mitra"
+  },
+  "homepage": "https://github.com/SohamXYZDev/oss-contributor-skill",
+  "repository": "https://github.com/SohamXYZDev/oss-contributor-skill",
+  "license": "MIT",
+  "keywords": ["agent-skills", "open-source", "github", "pull-requests", "gh-cli", "workflow"]
+}
